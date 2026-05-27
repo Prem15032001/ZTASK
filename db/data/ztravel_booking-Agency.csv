@@ -1,0 +1,21 @@
+agency_id,name,street,postal_code,city,country_code,phone_number,email_address,web_address,mime_type,filename,last_changed_at
+A101,Sky Travels,MG Road,500001,Hyderabad,IND,9876543210,sky@travel.com,www.skytravels.com,image/png,logo1.png,2026-01-01T10:00:00
+A102,Global Tours,Connaught Place,110001,Delhi,IND,9876543211,global@travel.com,www.globaltours.com,image/png,logo2.png,2026-01-02T10:00:00
+A103,Holiday Hub,Brigade Road,560001,Bangalore,IND,9876543212,holiday@travel.com,www.holidayhub.com,image/png,logo3.png,2026-01-03T10:00:00
+A104,Travel Express,Anna Salai,600001,Chennai,IND,9876543213,express@travel.com,www.travelexpress.com,image/png,logo4.png,2026-01-04T10:00:00
+A105,Fly Easy,Panjagutta,500082,Hyderabad,IND,9876543214,fly@travel.com,www.flyeasy.com,image/png,logo5.png,2026-01-05T10:00:00
+A106,World Explorer,Banjara Hills,500034,Hyderabad,IND,9876543215,world@travel.com,www.worldexplorer.com,image/png,logo6.png,2026-01-06T10:00:00
+A107,Air Connect,Marine Drive,400001,Mumbai,IND,9876543216,air@travel.com,www.airconnect.com,image/png,logo7.png,2026-01-07T10:00:00
+A108,Dream Vacations,Sector 18,201301,Noida,IND,9876543217,dream@travel.com,www.dreamvacations.com,image/png,logo8.png,2026-01-08T10:00:00
+A109,Trip Planner,Salt Lake,700091,Kolkata,IND,9876543218,trip@travel.com,www.tripplanner.com,image/png,logo9.png,2026-01-09T10:00:00
+A110,Journey Makers,FC Road,411004,Pune,IND,9876543219,journey@travel.com,www.journeymakers.com,image/png,logo10.png,2026-01-10T10:00:00
+A111,Blue Sky Travels,Law Garden,380001,Ahmedabad,IND,9876543220,blue@travel.com,www.bluesky.com,image/png,logo11.png,2026-01-11T10:00:00
+A112,Travel Buddy,Hitech City,500081,Hyderabad,IND,9876543221,buddy@travel.com,www.travelbuddy.com,image/png,logo12.png,2026-01-12T10:00:00
+A113,Vacation World,MG Road,682001,Kochi,IND,9876543222,vacation@travel.com,www.vacationworld.com,image/png,logo13.png,2026-01-13T10:00:00
+A114,Holiday Makers,Gomti Nagar,226010,Lucknow,IND,9876543223,makers@travel.com,www.holidaymakers.com,image/png,logo14.png,2026-01-14T10:00:00
+A115,Fly India,Jagatpura,302017,Jaipur,IND,9876543224,flyindia@travel.com,www.flyindia.com,image/png,logo15.png,2026-01-15T10:00:00
+A116,Explore More,Patia,751024,Bhubaneswar,IND,9876543225,explore@travel.com,www.exploremore.com,image/png,logo16.png,2026-01-16T10:00:00
+A117,Happy Journey,Ring Road,395002,Surat,IND,9876543226,happy@travel.com,www.happyjourney.com,image/png,logo17.png,2026-01-17T10:00:00
+A118,Travel Point,Alkapuri,390007,Vadodara,IND,9876543227,point@travel.com,www.travelpoint.com,image/png,logo18.png,2026-01-18T10:00:00
+A119,Adventure Trips,Civil Lines,211001,Prayagraj,IND,9876543228,adventure@travel.com,www.adventuretrips.com,image/png,logo19.png,2026-01-19T10:00:00
+A120,City Travels,T Nagar,600017,Chennai,IND,9876543229,city@travel.com,www.citytravels.com,image/png,logo20.png,2026-01-20T10:00:00

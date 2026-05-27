@@ -1,0 +1,21 @@
+carrier_id,name,currency_code
+AI,Air India,INR
+SQ,Singapore Airlines,USD
+BA,British Airways,EUR
+TG,Thai Airways,USD
+EY,Etihad Airways,AED
+UA,United Airlines,USD
+AZ,Alitalia,EUR
+JL,Japan Airlines,USD
+LH,Lufthansa,EUR
+AC,Air Canada,USD
+EK,Emirates,AED
+LX,Swiss Air,EUR
+QF,Qantas,USD
+IB,Iberia,EUR
+DL,Delta Airlines,USD
+AF,Air France,EUR
+QR,Qatar Airways,QAR
+MH,Malaysia Airlines,MYR
+CX,Cathay Pacific,USD
+SV,Saudi Airlines,SAR
