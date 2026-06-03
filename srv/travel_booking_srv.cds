@@ -1,8 +1,14 @@
 using ztravel_booking from '../db/travel_booking';
 
 service TravelBookingService {
-    @odata.draft.enabled
-    entity Travels as projection on ztravel_booking.Travel;
+
+    @odata.draft.enabled    
+    entity Travels as projection on ztravel_booking.Travel 
+        actions {
+            action Accept( ) returns String;
+    action Reject( ) returns String;
+        
+    }
     // {
     //     *,
     //     bookings : redirected to Bookings,
@@ -10,6 +16,7 @@ service TravelBookingService {
     //     customer : redirected to Customers
     // }
     entity Bookings as projection on ztravel_booking.Booking;
+    
     // {
     //     *,
     //     travels   : redirected to Travels,
@@ -37,7 +44,17 @@ annotate TravelBookingService.Travels with @UI.LineItem :[
 {Value : bookingFee,Label : 'Booking Fee',Position : 45},
 {Value : totalPrice,Label : 'Total Price',Position : 50},
 {Value : description,Label : 'Description',Position : 55},
-{Value : overallStatus,Label : 'Overall Status',Position : 60}
+{Value : overallStatus,Label : 'Overall Status',Position : 60},
+{
+Action : 'TravelBookingService.Accept',
+Label : 'Accept',
+$Type:'UI.DataFieldForAction'
+},
+{
+    Action : 'TravelBookingService.Reject',
+    Label : 'Reject',
+    $Type:'UI.DataFieldForAction'
+}
 
 ];
 
@@ -51,7 +68,17 @@ annotate TravelBookingService.Travels with @UI.Identification#travels :[
 {Value : bookingFee,Label : 'Booking Fee',Position : 45},
 {Value : totalPrice,Label : 'Total Price',Position : 50},
 {Value : description,Label : 'Description',Position : 55},
-{Value : overallStatus,Label : 'Overall Status',Position : 60}
+{Value : overallStatus,Label : 'Overall Status',Position : 60},
+{
+Action : 'TravelBookingService.Accept',
+Label : 'Accept',
+$Type:'UI.DataFieldForAction'
+},
+{
+    Action : 'TravelBookingService.Reject',
+    Label : 'Reject',
+    $Type:'UI.DataFieldForAction'
+}
 
 ];
 
@@ -80,7 +107,7 @@ annotate TravelBookingService.Travels with @UI.Facets :[
 
 annotate TravelBookingService.Bookings with @UI.LineItem :[
 {Value : booking_uuid,Label : 'Booking UUID',Position : 10},
-{Value : travelId,Label : 'Travel ID',Position : 15},
+{Value : travel_uuid,Label : 'Travel UUID',Position : 15},
 {Value : bookingId,Label : 'Booking ID',Position : 20},
 {Value : bookingDate,Label : 'Booking Date',Position : 30},
 {Value : customerId,Label : 'Customer ID',Position : 40},
@@ -88,7 +115,7 @@ annotate TravelBookingService.Bookings with @UI.LineItem :[
 {Value : connectionId,Label : 'Connection ID',Position : 60},
 {Value : flightDate,Label : 'Flight Date',Position : 70},
 {Value:  flightPrice,Label : 'Flight Price',Position : 80},
-{Value : currencyCode,Label : 'Currency Code',Position : 90},
+{Value : currencyCode,Label : 'Currency Code',Position : 90}
 ];
 
 annotate TravelBookingService.Bookings with @UI.Facets :[
@@ -108,7 +135,7 @@ annotate TravelBookingService.Bookings with @UI.Facets :[
 
 annotate TravelBookingService.Bookings with @UI.Identification#bookings :[
 {Value : booking_uuid,Label : 'Booking UUID',Position : 10},
-{Value : travelId,Label : 'Travel ID',Position : 15},
+{Value : travel_uuid,Label : 'Travel UUID',Position : 15},
 {Value : bookingId,Label : 'Booking ID',Position : 20},
 {Value : bookingDate,Label : 'Booking Date',Position : 30},
 {Value : customerId,Label : 'Customer ID',Position : 40},

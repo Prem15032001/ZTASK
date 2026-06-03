@@ -15,7 +15,7 @@ entity Travel : managed {             //Travel Entity
     currencyCode : String(5);
     description : String(255);
     overallStatus : String(2);
-     bookings : Composition of many Booking on bookings.travels = $self;
+     bookings : Composition of many Booking on bookings.travel_uuid = $self.travel_uuid;
      agency  : Association to one Agency on agency.agency_id = agencyId;
      customer : Association to one Customer on customer.customer_id = customerId;
      currency : Association to one CurrencyCode on currency.waers = currencyCode;
@@ -119,7 +119,7 @@ entity Agency : managed {                //Agency Entity
 entity Booking : managed {                 //Booking Entity
     key booking_uuid : UUID;
     bookingId      : Integer;
-    travelId       : Integer;
+    travel_uuid       : UUID;
     bookingDate    : Date;
     customerId     : String(6);
     carrierId      : String(3);
@@ -129,7 +129,7 @@ entity Booking : managed {                 //Booking Entity
     flightPrice    : Decimal(15,2);
     currencyCode   : String(5);
 
-travels : Association to one Travel on travels.travelId = travelId;
+travels : Association to one Travel on travels.travel_uuid = travel_uuid;
        customer : Association to one Customer on customer.customer_id = customerId;
     connection : Association to one Connection on connection.carrier_id = carrierId and connection.connection_id = connectionId;
 
